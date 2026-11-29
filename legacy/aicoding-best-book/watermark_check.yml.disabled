@@ -1,0 +1,102 @@
+name: Auto Watermark
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  watermark:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. 拉取仓库
+      - name: Checkout repository
+        uses: actions/checkout@v3
+        with:
+          fetch-depth: 0
+
+      # 2. 设置 Python
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+
+      # 3. 安装依赖
+      - name: Install dependencies
+        run: |
+          pip install pillow numpy
+
+      # 4. 找到本次提交中所有新增或修改的图片
+      - name: Get added/modified images
+        id: changed_images
+        run: |
+          echo "Collecting changed images..."
+          FILES=$(git diff --name-only -z ${{ github.sha }}^ ${{ github.sha }} | grep -zE '\.(png|jpg|jpeg)$' | tr '\0' '\n')
+          echo "Changed images:"
+          echo "$FILES"
+          echo "FILES<<EOF" >> $GITHUB_ENV
+          echo "$FILES" >> $GITHUB_ENV
+          echo "EOF" >> $GITHUB_ENV
+
+      # 5. 如果没有图片，直接退出
+      - name: Skip if no images
+        if: env.FILES == ''
+        run: |
+          echo "No images changed"
+          exit 0
+
+      # 6. 给图片加水印（覆盖原图）
+      - name: Add watermark
+        if: env.FILES != ''
+        run: |
+          echo "Adding watermark..."
+          echo "$FILES" | while IFS= read -r f; do
+            echo "Processing $f"
+            python scripts/add_watermark.py \
+              --input "$f" \
+              --text "文艺倾年" \
+              --opacity 140 \
+              --stego
+            if [ ! -f "$f" ]; then
+              echo "❌ Failed to write watermark for $f"
+              exit 1
+            fi
+          done
+
+      # 7. 等待 5 秒，确保文件系统 flush
+      - name: Wait before verification
+        if: env.FILES != ''
+        run: |
+          echo "⏱ Waiting 5 seconds before watermark verification..."
+          sleep 5
+
+      # 8. 检测水印
+      - name: Verify watermark
+        if: env.FILES != ''
+        run: |
+          echo "$FILES" | while IFS= read -r f; do
+            echo "🔍 Checking watermark in $f..."
+            python scripts/check_watermark.py --input "$f"
+            if [ $? -ne 0 ]; then
+              echo "❌ Watermark missing in $f"
+              exit 1
+            fi
+          done
+          echo "✅ All watermarks verified successfully."
+
+      # 9. Push 回仓库
+      - name: Commit & push watermarked images
+        if: env.FILES != ''
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          echo "$FILES" | while IFS= read -r f; do
+            git add "$f"
+          done
+          git diff --cached --quiet || git commit -m "Auto watermark added"
+          git push origin HEAD

@@ -1,0 +1,1046 @@
+{
+  "source": "rongchenyang/aicoding-best-book",
+  "revision": "80ffab0109843bdd53f18b800558d8fa7df6b3c0",
+  "files": [
+    {
+      "path": "assets/banner/banner.png",
+      "sha256": "dccd2489b0f2028490f1e96daaa3675d40444ff3f4eab4c3f61c2f2dc1d262d2"
+    },
+    {
+      "path": "assets/structure/AI辅助编程：从入门到实践框架图.pdf",
+      "sha256": "71e8d9773ee695e41ef082c97dc93ef68bdd68d5db305ff659316bd4e451845c"
+    },
+    {
+      "path": "assets/structure/AI辅助编程：从入门到实践框架图.png",
+      "sha256": "09f2a3dc27e10633a6283400e7ac3ef825e697f35460724ef29485064ac5d042"
+    },
+    {
+      "path": "assets/structure/AI辅助编程：从入门到实践框架图.xmind",
+      "sha256": "855a0ccbacca26f3458f24161df6f13c91597a1adb91bf6721218e780ec74d8f"
+    },
+    {
+      "path": "assets/word/msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f"
+    },
+    {
+      "path": "images/chapter1/图1-1.png",
+      "sha256": "3714fba8702af85cfaf0a2e2109e8814328789a5ab442f56adc886c9421407b1"
+    },
+    {
+      "path": "images/chapter1/图1-2.png",
+      "sha256": "b2ee149ea4301414bc5be24822caebcb9ebeb2a30eb6c3c3525fdf796b28b426"
+    },
+    {
+      "path": "images/chapter1/图1-3.png",
+      "sha256": "20cf6dc48c0c9dc15dd65a29a333a7826e05ae5099747994228b195fd2ac1fce"
+    },
+    {
+      "path": "images/chapter1/图1-4.png",
+      "sha256": "b78cbed6e832815af4d5672fff75b8caebe6d7afcb93fdd5d32ce6b921b7d387"
+    },
+    {
+      "path": "images/chapter1/图1-5.png",
+      "sha256": "aadd6ef7389227b6e3160ae5ccb682700c2bb0a34956483a3cf5de3167b26ea6"
+    },
+    {
+      "path": "images/chapter10/图10-1.png",
+      "sha256": "c925deb3e1b3732354f0cf476c1815b7216de6ba6777f7d87e030259619ec423"
+    },
+    {
+      "path": "images/chapter10/图10-2.png",
+      "sha256": "b0fad380902f17934093c5f79065414b28ca74fede0e04e67e10a4fe29d1fc07"
+    },
+    {
+      "path": "images/chapter10/图10-3.png",
+      "sha256": "b1aa55e1eee37731e2599bb224af867dfea469516eb8b38ae4e54705004cf9b2"
+    },
+    {
+      "path": "images/chapter10/图10-4.png",
+      "sha256": "3eba67f6f0830a6823615b48770e52a6c80e64ae2ce3a2a6727eee6a5e16350c"
+    },
+    {
+      "path": "images/chapter10/图10-5.png",
+      "sha256": "428ed462c6b33c81c789480f69600098adc675749551b893f4799744d2912972"
+    },
+    {
+      "path": "images/chapter10/图10-6.png",
+      "sha256": "901c8814b1ed02c93f0137e128f3717422db2ad2130ae90bb1d7b3d550bd7c4a"
+    },
+    {
+      "path": "images/chapter10/图10-7.png",
+      "sha256": "ed3e051c747c516ebf3e2639e7e237f0fdc04655eac5be0072fb7c2964ca0aae"
+    },
+    {
+      "path": "images/chapter2/图2-1.png",
+      "sha256": "bc879b275e4eba32fcf06f1540e98e7f2744d75b3f3ebe5e79dd8cafe131007c"
+    },
+    {
+      "path": "images/chapter2/图2-2.png",
+      "sha256": "0c095f30f5e703b7cce6dade6a9d0491636e87ebe04a39829ae17bf25df8074e"
+    },
+    {
+      "path": "images/chapter2/图2-3.png",
+      "sha256": "b8824d87b2147152ff4a6277ec84d5c5b58e07b6ce8da081ec36de1124bc45f9"
+    },
+    {
+      "path": "images/chapter2/图2-4.png",
+      "sha256": "d8b818555cc2806a72a8336c86f22a07cdbce3e8ab85e06676b0bfd22976ecc2"
+    },
+    {
+      "path": "images/chapter2/图2-5.png",
+      "sha256": "61f45d7f1c7fa2528fc86bdb63c6f9ed780bb24e6638521e5d90cc682880d388"
+    },
+    {
+      "path": "images/chapter2/图2-6.png",
+      "sha256": "4dd74f28960f433b32ac02619b423bf5c5a368ad6fe67ee31059c84f8aee7380"
+    },
+    {
+      "path": "images/chapter2/图2-7.png",
+      "sha256": "ba0c710a89ddb65ccbd9e4c6cb00e231e9e158a01ffdda34a94fb558c604a430"
+    },
+    {
+      "path": "images/chapter2/图2-8.png",
+      "sha256": "c9509e18c1b2a9ece001da4b3e2685f3bb7d723a8fa2ad238e5a177a721cfa03"
+    },
+    {
+      "path": "images/chapter2/图2-9.png",
+      "sha256": "15f0bb30d92246f240e874a8744e4021fe3d0bb88d2fdd8b6a5999d1c8c5b7a2"
+    },
+    {
+      "path": "images/chapter3/图3-1.png",
+      "sha256": "293a16684841221cfcc4a1aab63f75a4ca396dcaacc502724489d4ed1e393645"
+    },
+    {
+      "path": "images/chapter3/图3-10.png",
+      "sha256": "84f99815496908fe689b3c678a3642b51421b0d853966926655b0f3f6ced8fb5"
+    },
+    {
+      "path": "images/chapter3/图3-11.png",
+      "sha256": "db4d1b43371edb1f5965ec3fc5500c98566e2d3585eee40bd48ca6671b7af917"
+    },
+    {
+      "path": "images/chapter3/图3-12.png",
+      "sha256": "9413463b88f98d1fc6ec19014c41692a6bb71252537d5cde598b8267d63a0b6a"
+    },
+    {
+      "path": "images/chapter3/图3-13.png",
+      "sha256": "a622e30c91c999cfd7b49a80876290b6d635339a388d6321f8b9bef6806b892e"
+    },
+    {
+      "path": "images/chapter3/图3-14.png",
+      "sha256": "d82132db3e5a6fff44dd7998c1122068a09b23bb35c6b4b4e3b303d4ddc2fc34"
+    },
+    {
+      "path": "images/chapter3/图3-15.png",
+      "sha256": "25be00938ddf06ab4712c45b80b359aa8e98ece924572d197ad3141f329e7ed6"
+    },
+    {
+      "path": "images/chapter3/图3-16.png",
+      "sha256": "b847a46c0a1f49cdaec7fd203934fe1e530ad8c747d3fbaafd80c4528672a2a0"
+    },
+    {
+      "path": "images/chapter3/图3-17.png",
+      "sha256": "8a93bd8a68568b159103cd1bc06d4b7fde5a2153db99f2784b0892097a9d549b"
+    },
+    {
+      "path": "images/chapter3/图3-2.png",
+      "sha256": "981b2df2f9b83065d6de36e6221f3b22877a28af60c25a2fddf8cc83059c955e"
+    },
+    {
+      "path": "images/chapter3/图3-3.png",
+      "sha256": "51b67e344e492a95a94c922702cfb261f8ddd2ce32d6a262dcbef6450f425b0b"
+    },
+    {
+      "path": "images/chapter3/图3-4.png",
+      "sha256": "1065c3261c8eeac8a06cc84d34e30aff3e66ca9286b74ff0cd35bd94ebd89bdd"
+    },
+    {
+      "path": "images/chapter3/图3-5.png",
+      "sha256": "452f992724df409e8f0f05dc223b28e301532500aac7dd5914c67373ed35984f"
+    },
+    {
+      "path": "images/chapter3/图3-6.png",
+      "sha256": "5ea3f080d75794d4925d2e0bf02f862c94526f0c5b545990c9ae2bfa6934190d"
+    },
+    {
+      "path": "images/chapter3/图3-7.png",
+      "sha256": "329fb31e5350316096dc90e6be5d3ba35d3bd13ea4941485f322d4b0a7b400f2"
+    },
+    {
+      "path": "images/chapter3/图3-8.png",
+      "sha256": "76293d6932a2e24f13eb5a7d2355640582515bc1170dd1b3f3ea3c1dd0d5ba4c"
+    },
+    {
+      "path": "images/chapter3/图3-9.png",
+      "sha256": "2f04635a982b67641cd347cb5efe383d46cd9588818c6c4aa5f0f0036ffb3a26"
+    },
+    {
+      "path": "images/chapter4/图4-1.png",
+      "sha256": "9b7a83dc0b948c9b3789fe38fa3cbf776d0b3913e1d874659b93f9a199e51c65"
+    },
+    {
+      "path": "images/chapter4/图4-10.png",
+      "sha256": "32b8ed0343768c27e5d54735173eee666b56acfac89b18b01feed1ad1dbe50d7"
+    },
+    {
+      "path": "images/chapter4/图4-11.png",
+      "sha256": "b38080d7c2c5de99f67ceb0decda16be5376ace1cf52c4b39f252c71f144601a"
+    },
+    {
+      "path": "images/chapter4/图4-12.png",
+      "sha256": "acf032dd22e5531ec4d795cafdc6a2b0eb35b6275ac4c56170d9fefeb4c98b2f"
+    },
+    {
+      "path": "images/chapter4/图4-13.png",
+      "sha256": "f6433f32277058f818dabc61fd308a1fab78268a089adbac035e16c7a1ca0be5"
+    },
+    {
+      "path": "images/chapter4/图4-14.png",
+      "sha256": "be77834453506dddb6fb366dd07bb0fedd30b33273e0967b23031af085c5cd9b"
+    },
+    {
+      "path": "images/chapter4/图4-15.png",
+      "sha256": "9709f7600764ddf3f24f1ec372e1efed54bf6ea81548da961d6fcc67369318d1"
+    },
+    {
+      "path": "images/chapter4/图4-2.png",
+      "sha256": "5114f5805024e84ba05e85aefbccfc2134992223b5e0c4f2b3552886311a300e"
+    },
+    {
+      "path": "images/chapter4/图4-3.png",
+      "sha256": "00c74a518525c5fe5c5f38a0cdf65e9658e7c1ce538e7a2210d7f030d068b259"
+    },
+    {
+      "path": "images/chapter4/图4-4.png",
+      "sha256": "c0a5992ddcd4c4f9a67d5a945dbd70aeefc0f2455b6b4b9b9c443ea9098ff020"
+    },
+    {
+      "path": "images/chapter4/图4-5.png",
+      "sha256": "be35b58ff5800d6d6ad02870a5aaf447105c37c47bebc33dfc6a5049e417c940"
+    },
+    {
+      "path": "images/chapter4/图4-6.png",
+      "sha256": "3d29f65928c4d8d54174bf972940fb97ca6549070af39ade57a65141d9c39f24"
+    },
+    {
+      "path": "images/chapter4/图4-7.png",
+      "sha256": "ed99c1944d85c15ac36ba192349a469d4d789b822e468401d1143114d412976b"
+    },
+    {
+      "path": "images/chapter4/图4-8.png",
+      "sha256": "a246d1608de3113138188c2254fbf68546159f5a55b182b72477223843a24bee"
+    },
+    {
+      "path": "images/chapter4/图4-9.png",
+      "sha256": "14cd92e5636099673fc01281e715b843e52d450e191259cc9ab112b79e05c34c"
+    },
+    {
+      "path": "images/chapter5/图5-1.png",
+      "sha256": "3d936bad7bbb3c1759bf93f36b77426d5b1ba7745d6a19b93bb5c581532d4ff3"
+    },
+    {
+      "path": "images/chapter5/图5-2.png",
+      "sha256": "2ea2b217d327488c2816f9afdff279079332bf7c8c7f66f233214d5475e3fd79"
+    },
+    {
+      "path": "images/chapter6/图6-1.png",
+      "sha256": "f531d5109e6d86a172297f912a8d4a4512570210caf4d5323c2350be57b29e24"
+    },
+    {
+      "path": "images/chapter6/图6-2.png",
+      "sha256": "e69cde198cbf84165743f99c2cdb910bfc53ab142bd80df57f8f5c3d930917f5"
+    },
+    {
+      "path": "images/chapter6/图6-3.png",
+      "sha256": "1a2d1ff6f21eb5e5b87240022bb6af93ec35342ef9d064fe1c40cabe9b4e2492"
+    },
+    {
+      "path": "images/chapter6/图6-4.png",
+      "sha256": "e8e9caffcb17506ad55c52b62c6a057a6c2f4484577b608b7ba53d1342b851a3"
+    },
+    {
+      "path": "images/chapter6/图6-5.png",
+      "sha256": "fc50ca9b5751e7fa091de122b76f0ac3e40367ea9e323156751ce86388862488"
+    },
+    {
+      "path": "images/chapter6/图6-6.png",
+      "sha256": "1ff004463f0a64d8de2217b0b1d456c8a5a586a2dccc15a1280f63c32a9f23c7"
+    },
+    {
+      "path": "images/chapter6/图6-7.png",
+      "sha256": "c1cc3a362a728cbb547562c646cc3c840d4883a884b384583bd295e6d9d43d00"
+    },
+    {
+      "path": "images/chapter6/图6-8.png",
+      "sha256": "ac4ae6ba6d58c44541d2376b86c50a76d1732bb22fff2161cb14cd6126151851"
+    },
+    {
+      "path": "images/chapter7/图7-1.png",
+      "sha256": "719177fc58b9412fe195aee4ba58023ed00f32e448b5e8af13a08b4b11066ea9"
+    },
+    {
+      "path": "images/chapter7/图7-10.png",
+      "sha256": "32102b5f443a602fc636e5c8a2f62c4cc54308e3bded94f62fe32d2349155713"
+    },
+    {
+      "path": "images/chapter7/图7-11.png",
+      "sha256": "94cf097f0fddb19ddd3719e34b27001229d35bd0339ff482432568f1d015b2ea"
+    },
+    {
+      "path": "images/chapter7/图7-12.png",
+      "sha256": "b4afe8ef1bbe29b959971f2b5efe7204d7f0de999546cea9ab818dd2a2799b92"
+    },
+    {
+      "path": "images/chapter7/图7-13.png",
+      "sha256": "ff1c403d7063d2be03e181ee7e7d24f2dd634d0c440c1eaf14ee1f4998309a40"
+    },
+    {
+      "path": "images/chapter7/图7-14.png",
+      "sha256": "695ae511d4becedc7e5eeac641db6b77ee1d7de46421d6c4b130294acd2e2dd1"
+    },
+    {
+      "path": "images/chapter7/图7-15.png",
+      "sha256": "925e33257bb873a2015c09cd2310183e522a03b24e29f0602fc33f5b979ab6d1"
+    },
+    {
+      "path": "images/chapter7/图7-16.png",
+      "sha256": "a4f358792d8d387f8b225c8968612309480a9fc7c71fbe447096774e67a990df"
+    },
+    {
+      "path": "images/chapter7/图7-17.png",
+      "sha256": "9a71499b281b8ec56bcaf6d1ba9fcaf19cf897f95fe729f52fe0b7d4a02ea7a8"
+    },
+    {
+      "path": "images/chapter7/图7-2.png",
+      "sha256": "9478378d9628d70175e31c765f8bed62f297045a6842fd48017ac350593a82ab"
+    },
+    {
+      "path": "images/chapter7/图7-3.png",
+      "sha256": "e1f5f4b66ec4e1199ca62c1c88071889580572f259b6a0f3a2087c7529cfb607"
+    },
+    {
+      "path": "images/chapter7/图7-4.png",
+      "sha256": "84cc40bc3cade006165cb1fe238303068eb7c3185e46768dd0cbc58ce7e50a4e"
+    },
+    {
+      "path": "images/chapter7/图7-5.png",
+      "sha256": "9f8b36417be1d76326db300b85b4040be52935d06c49b7f99b10510a19c06ba2"
+    },
+    {
+      "path": "images/chapter7/图7-6.png",
+      "sha256": "8799284a73721ccff5f02cd8f387c774cf45690fe3fbe8374fff9a5f28e72b9f"
+    },
+    {
+      "path": "images/chapter7/图7-7.png",
+      "sha256": "c202fbfbc63f6662ea23ff25214c3412c99e624d234957b81d236208bf0a4bd5"
+    },
+    {
+      "path": "images/chapter7/图7-8.png",
+      "sha256": "9db415d3dd4724a345ee9bb447d6d6080ecbe506c50c2c21755f72cb9cc66043"
+    },
+    {
+      "path": "images/chapter7/图7-9.png",
+      "sha256": "568d4cd377a34fcefd5ec079abf785827dd1be20814a809cd5b1170f1b43cc02"
+    },
+    {
+      "path": "images/chapter8/图8-1.png",
+      "sha256": "5a403bca11326377584f207ebf3bfe511bc9f55645ac47f22c19eca3f3871c05"
+    },
+    {
+      "path": "images/chapter8/图8-10.png",
+      "sha256": "94edce515cf2fd1633f29211083493251b8773b9fd187e201f5fed32eaa31aa4"
+    },
+    {
+      "path": "images/chapter8/图8-2.png",
+      "sha256": "1c0076c141929a0a8912bc3eddfcfc464e2197eab939eed594cdd6d0084ff911"
+    },
+    {
+      "path": "images/chapter8/图8-3.png",
+      "sha256": "a8a20e83cd6b8452b4fd3020fab58a76cdd55e036a2da802f231fa889a4a2619"
+    },
+    {
+      "path": "images/chapter8/图8-4.png",
+      "sha256": "970df8051ac44ae08c914ffa714c48b2bb6cdf53a521fc90c766ef1464ce6dac"
+    },
+    {
+      "path": "images/chapter8/图8-5.png",
+      "sha256": "b113d4a6a0c5e212af35e9fa522e704e44abe45d4a247d0ab6f295ab5915082d"
+    },
+    {
+      "path": "images/chapter8/图8-6.png",
+      "sha256": "18ca3b4c36b6ac7ffa6975dedd3ed2375417c0e7195afe28bd969c1b987c6414"
+    },
+    {
+      "path": "images/chapter8/图8-7.png",
+      "sha256": "cc60bc6653d3b7bf02c8b6ed28fbe37af28b77c191464775d5f3c4bc698519e8"
+    },
+    {
+      "path": "images/chapter8/图8-8.png",
+      "sha256": "6613d9b30ab2653008b156346cbb9f882397f8533e38b6f52d1c92d36501f935"
+    },
+    {
+      "path": "images/chapter8/图8-9.png",
+      "sha256": "c11422e0686b074964fb7b6385c146d43493c813260f5429f9e602e5cbed03d2"
+    },
+    {
+      "path": "exercises/chapter1/README.md",
+      "sha256": "815e104715a150660a27288c50975ad0feb127ec61456b74bba09e50b46cc506"
+    },
+    {
+      "path": "exercises/chapter1/resources/solution_1.md",
+      "sha256": "816dd28ff2df84dc63abd442779b020b2ba839b8d352dcf4d0d0faefef3b023c"
+    },
+    {
+      "path": "exercises/chapter1/resources/solution_10.md",
+      "sha256": "eb6e59d25115569deb20af10b1628effcb9de14c566d477860b8b389e88db12f"
+    },
+    {
+      "path": "exercises/chapter1/resources/solution_2.md",
+      "sha256": "db3b8047eb87374dd06823c777d9bd1962551168e61076db9378cd2a796201d4"
+    },
+    {
+      "path": "exercises/chapter1/resources/solution_3.md",
+      "sha256": "343145e3d5ab44502f2683dcd814ea02d045f213ce1b09a73f6767b31de633d7"
+    },
+    {
+      "path": "exercises/chapter1/resources/solution_4.md",
+      "sha256": "a3fc193e5612883769bf1fb380c05ec7831f10d6e802aa8924057997963747b0"
+    },
+    {
+      "path": "exercises/chapter1/resources/solution_5.md",
+      "sha256": "21234cff7a5f441fafd3fdd1dba600cc425d1f08a3dc0c909f0985d49f451a1f"
+    },
+    {
+      "path": "exercises/chapter1/resources/solution_6.md",
+      "sha256": "56b24dbbddfac799e3115c0ef4665a77b8533e2a2ca5428049944b61577545ed"
+    },
+    {
+      "path": "exercises/chapter1/resources/solution_7.md",
+      "sha256": "5e645001e306c25a2471952e2a9e899d175f2c082dec010222b13cbdee86faf2"
+    },
+    {
+      "path": "exercises/chapter1/resources/solution_8.md",
+      "sha256": "ddd16ee713b47ec9282e08946eda9a18d695592f9c3e8551ef4df3e6284aa198"
+    },
+    {
+      "path": "exercises/chapter1/resources/solution_9.md",
+      "sha256": "a07dd577b5b78b1660c53770f85eebe9faa35a98f335a387eb771133ebd0ceed"
+    },
+    {
+      "path": "exercises/chapter1/solution/solution_1.md",
+      "sha256": "899aab5271a9a9696d8dd30c13c2268a53fe76a2d9ddc41c0fb0c30ff6b2e0b9"
+    },
+    {
+      "path": "exercises/chapter1/solution/solution_10.md",
+      "sha256": "f768351ce07e60bb4e5c8dddf818f3ac89fb6c8254de9477b90148bf0be54a8b"
+    },
+    {
+      "path": "exercises/chapter1/solution/solution_2.md",
+      "sha256": "d4f793ab768544b6b159fe3a82181efb243a7d0aae944ecbf8a1a1f744cd206d"
+    },
+    {
+      "path": "exercises/chapter1/solution/solution_3.md",
+      "sha256": "59a92715fd03625403e94a12aea7d624edfd39f557e8c141f49b4c8eeb2f0b0b"
+    },
+    {
+      "path": "exercises/chapter1/solution/solution_4.md",
+      "sha256": "5823c25c223227481dd0f417c8c8cab4031c92d520f3efcb25ce70299a00ae17"
+    },
+    {
+      "path": "exercises/chapter1/solution/solution_5.md",
+      "sha256": "ed53140ab41b212297bcbe9b5d9f8ffd2ecb6c4727eb0eba053d2dc44713216a"
+    },
+    {
+      "path": "exercises/chapter1/solution/solution_6.md",
+      "sha256": "0d79ad1808ed2f45cbabba2e85226fb0f15aec410f8839ba84a21d47109e80d5"
+    },
+    {
+      "path": "exercises/chapter1/solution/solution_7.md",
+      "sha256": "9074137ab38e2cb4059a23a1e43336cb07a07fc59548738071e3662eb72b0df8"
+    },
+    {
+      "path": "exercises/chapter1/solution/solution_8.md",
+      "sha256": "75c9926f6cc6043c749dbdca16a76074afedb2d01d7e07ee6c1f8b661cbb78a8"
+    },
+    {
+      "path": "exercises/chapter1/solution/solution_9.md",
+      "sha256": "c0c15c2875467731f1a20934382fcbb4ed089d6ae77c598a92cf338a997d8b79"
+    },
+    {
+      "path": "exercises/chapter10/README.md",
+      "sha256": "9bcea6c0dc94ffd78780514c9544a5081a4e5fbbf55d7fab57ca5b7e0804418e"
+    },
+    {
+      "path": "exercises/chapter10/resources/solution_1.md",
+      "sha256": "2b06af42cf21a2525696c20bd2e8702a9b59875adcf5fb8b4fe459d2dba4a75c"
+    },
+    {
+      "path": "exercises/chapter10/resources/solution_2.md",
+      "sha256": "3a38b3be28a6eb7f637c9e0a64c8686e41dc9a8848038319353745cd217f49ea"
+    },
+    {
+      "path": "exercises/chapter10/resources/solution_3.md",
+      "sha256": "4e069fde092ac9553a083fcdc878575c026ce78f706960794010ce4f08562c0a"
+    },
+    {
+      "path": "exercises/chapter10/resources/solution_4.md",
+      "sha256": "15543b354ec58b7546526aa97d6b993482d31a0984355bf18140e9c1185eb9f8"
+    },
+    {
+      "path": "exercises/chapter10/resources/solution_5.md",
+      "sha256": "4972158a7b29b330243013f648fc3051c9bc193edf37519a0c976ca81cce25b9"
+    },
+    {
+      "path": "exercises/chapter10/resources/solution_6.md",
+      "sha256": "146dc9485804b461c33c482e8f46dffb3ed5a7aba82f3d078e0c51f8311f1fd2"
+    },
+    {
+      "path": "exercises/chapter10/resources/solution_7.md",
+      "sha256": "da74c08b822b2b6c0fb381d134fb4cd965848ff0bc51ef1c51ecde0806403e7f"
+    },
+    {
+      "path": "exercises/chapter10/solution/solution_1.md",
+      "sha256": "a6ed9d50a25697a3a0efddfd2ae77e3780e2469d966dd5b1eb78d730ba3c4b9d"
+    },
+    {
+      "path": "exercises/chapter10/solution/solution_2.md",
+      "sha256": "9da0b21dcec91adbc391cafd23c23cd65af846e1390dd2982fc04f62e103c6b9"
+    },
+    {
+      "path": "exercises/chapter10/solution/solution_3.md",
+      "sha256": "c336a25f9551d51b7a753faaa394bf363051b24575febd71dd4d2cd92267b724"
+    },
+    {
+      "path": "exercises/chapter10/solution/solution_4.md",
+      "sha256": "d1d4978d2dd20db0dfe45c2644288ef8b71242fdeed3e34eac86c90f8e5d13d2"
+    },
+    {
+      "path": "exercises/chapter10/solution/solution_5.md",
+      "sha256": "ecc007036f3609753b009db46842a78a06fe1af70d5e182f563af65ab3493ad4"
+    },
+    {
+      "path": "exercises/chapter10/solution/solution_6.md",
+      "sha256": "92e3230c023ab5163f0552d192af3535eaa63c178fe5c23469197aff2d007821"
+    },
+    {
+      "path": "exercises/chapter10/solution/solution_7.md",
+      "sha256": "29d443fa6abb1fb0b1b0430c3b2155e8ff4a15db0a59e71d9ba5c2fa28f32073"
+    },
+    {
+      "path": "exercises/chapter2/README.md",
+      "sha256": "040d803eda33365a5578a2faffd65469240f9bd918ff92372e8f499c7fa0595c"
+    },
+    {
+      "path": "exercises/chapter2/resources/solution_1.md",
+      "sha256": "b3d74f9b5947279eb746395def579ed7a6d532679dcc00b6585a6aaca8908ba6"
+    },
+    {
+      "path": "exercises/chapter2/resources/solution_2.md",
+      "sha256": "fbf268b200b2770c4c7f504873334d45578b6140309b82704b83cb4265ad62dd"
+    },
+    {
+      "path": "exercises/chapter2/resources/solution_3.md",
+      "sha256": "017346bdf33a8c309bd1dcbcdf78b458ef70eecad18d066d099f1f9632076f2e"
+    },
+    {
+      "path": "exercises/chapter2/resources/solution_4.md",
+      "sha256": "6bb9108d6e2d25d96fc4f659778c9aff5f28b3934c73aa7ac8dcf7afcd2709ca"
+    },
+    {
+      "path": "exercises/chapter2/resources/solution_5.md",
+      "sha256": "be33a14a527b6baba1a176f2f049dda0fdefb8f3625d0c39b526aa0765a892a1"
+    },
+    {
+      "path": "exercises/chapter2/solution/solution_1.md",
+      "sha256": "f3c74ef4ce18412f230211d8edeadc686d929fb84db58015203ea55ace83135b"
+    },
+    {
+      "path": "exercises/chapter2/solution/solution_2.md",
+      "sha256": "4a47fa254f804da80b104ff342da6d80ecd9d36208666591d4028af2e877ef5b"
+    },
+    {
+      "path": "exercises/chapter2/solution/solution_3.md",
+      "sha256": "8e98e5d8808b8d3e95f33f0599300b79d2db86ae43582835d6db902f28c33f8e"
+    },
+    {
+      "path": "exercises/chapter2/solution/solution_4.md",
+      "sha256": "cefc52e5c9385d7aec67e1df13aa0e459477ec78d432a6123dda442cfe80b7ab"
+    },
+    {
+      "path": "exercises/chapter2/solution/solution_5.md",
+      "sha256": "f025faf6cce04f072fb12ffea14f0d41a89884263a14e87093ffddab6f8a9e20"
+    },
+    {
+      "path": "exercises/chapter3/README.md",
+      "sha256": "8c4c8085d2801b67e2dbeebfb165586fe7630c7c65d7c69b08b333901cbf31ad"
+    },
+    {
+      "path": "exercises/chapter3/resources/solution_1.md",
+      "sha256": "418de962dda6c86516a132eeffcb658b3cd8890af829dcec6b49ae18a2d22dcd"
+    },
+    {
+      "path": "exercises/chapter3/resources/solution_10.md",
+      "sha256": "758b9af12a387684f4aa441d6568cac3a459b2708c33c0200216af6525c7e5e7"
+    },
+    {
+      "path": "exercises/chapter3/resources/solution_2.md",
+      "sha256": "3b277d564249997fdf8aad11a332228f77c373b56d7b37541ca7c399627cb432"
+    },
+    {
+      "path": "exercises/chapter3/resources/solution_3.md",
+      "sha256": "8d62c7afba23a14835c0e710c26fdb886ea44c2a90d83db281fe004c469c48f7"
+    },
+    {
+      "path": "exercises/chapter3/resources/solution_4.md",
+      "sha256": "4dda1e1e43403aa887780b60ef9433e3c9c4f469787765813321685c0e901e4d"
+    },
+    {
+      "path": "exercises/chapter3/resources/solution_5.md",
+      "sha256": "33c0572759bd283badc4b1a6e4a091fa5353d525b46d141a26ac11856c97c948"
+    },
+    {
+      "path": "exercises/chapter3/resources/solution_6.md",
+      "sha256": "8053eba82bf4ade3ff6476dbc611d4d2c97f1d04f4a1612d9f9f5b3ceb9bbe84"
+    },
+    {
+      "path": "exercises/chapter3/resources/solution_7.md",
+      "sha256": "63b1c14cc0fcd7535230dbc6a2a7349445111c1b21368680573112a4973d05c7"
+    },
+    {
+      "path": "exercises/chapter3/resources/solution_8.md",
+      "sha256": "ec2541cb7addbb1d60862e70a7b8768b957847fb3659a173ec598bad6a7f6881"
+    },
+    {
+      "path": "exercises/chapter3/resources/solution_9.md",
+      "sha256": "dbf308f4e1a9bb0f25f1bccae2f6ecf68182654f3c7ba683e77944f24f564c39"
+    },
+    {
+      "path": "exercises/chapter3/solution/solution_1.md",
+      "sha256": "769b5e5288f07f0f302dae0ae719bdb4325d724aa2e9d99189e9f0ccd13dac96"
+    },
+    {
+      "path": "exercises/chapter3/solution/solution_10.md",
+      "sha256": "aee59df00164ff8097b13b8b054bdcc3de6ea7f14a5093a1156d6c9ceb61aa9e"
+    },
+    {
+      "path": "exercises/chapter3/solution/solution_2.md",
+      "sha256": "62ac8c0c0f431d3f05d85fe30d0e99f9f9bbb9f410005080cece77aeaa56ce88"
+    },
+    {
+      "path": "exercises/chapter3/solution/solution_3.md",
+      "sha256": "6bebfd9550a02591dbc7954d0ff1df5e1f0de562579dc7f4f8efffdf227f180f"
+    },
+    {
+      "path": "exercises/chapter3/solution/solution_4.md",
+      "sha256": "3cde479e28cbd3ecbddf27a77773947717d62281fca629ee9151ba2731cae458"
+    },
+    {
+      "path": "exercises/chapter3/solution/solution_5.md",
+      "sha256": "8b78fd92978ebdecc831978cc879bf80ea6b857e6e327f93ec6f01ae662921d1"
+    },
+    {
+      "path": "exercises/chapter3/solution/solution_6.md",
+      "sha256": "b2d83a823a5d410d429e40b6862db8109e03159f4b68e37c71cc5c8cf6ca02d7"
+    },
+    {
+      "path": "exercises/chapter3/solution/solution_7.md",
+      "sha256": "9ad3fd48292380a9395b08b8df3e07d4f1f89fe1c5364a96bb7c636ac8a797c8"
+    },
+    {
+      "path": "exercises/chapter3/solution/solution_8.md",
+      "sha256": "c5bc3e5aea492307971225b1e47db5e753c3b28a759c78354ea549c3b62fc13b"
+    },
+    {
+      "path": "exercises/chapter3/solution/solution_9.md",
+      "sha256": "3f85812d6ec195a46b9e2a4a86934a9cc28bcd4030d3a36c6caba8c7e18f92ef"
+    },
+    {
+      "path": "exercises/chapter4/README.md",
+      "sha256": "faccacff245c9b70cd28882fc86adb6f11ecae522e8faafadd440b85747df609"
+    },
+    {
+      "path": "exercises/chapter4/resources/solution_1.md",
+      "sha256": "585edc86e716c37b36beb2e68dfc50aa0e0a6c3fe535e274dc6ca1ff49b8f42a"
+    },
+    {
+      "path": "exercises/chapter4/resources/solution_2.md",
+      "sha256": "aa009a79eae7221c0b83c4da230bd4791a696fc44611d170d37a43afcab2d6e7"
+    },
+    {
+      "path": "exercises/chapter4/resources/solution_3.md",
+      "sha256": "592ab76df4ebe7f744dcb7bc9c7a49b56eb0f28da2efc7bba7dfd73a3b2796a0"
+    },
+    {
+      "path": "exercises/chapter4/resources/solution_4.md",
+      "sha256": "8fade38d46d5550cfdaad97e4fd5352ee1e178f7b8181a7fabf2de1920997319"
+    },
+    {
+      "path": "exercises/chapter4/resources/solution_5.md",
+      "sha256": "0c287eefb89e08e9d8688b90949ba917dd8b69484f5f281281b8c221743b95db"
+    },
+    {
+      "path": "exercises/chapter4/resources/solution_6.md",
+      "sha256": "6e5faded3f839154115533dd41e9b301a1ef08cb11a0fc5728898d536f1704d9"
+    },
+    {
+      "path": "exercises/chapter4/solution/solution_1.md",
+      "sha256": "d4061b86a603ad2a814c9942965166f0d765562f42ac863ac7061a390ce19ac2"
+    },
+    {
+      "path": "exercises/chapter4/solution/solution_2.md",
+      "sha256": "2fec88f1bb42a772ece43c54fe0a42f0dd1983f6e0197be24a819786ab58f505"
+    },
+    {
+      "path": "exercises/chapter4/solution/solution_3.md",
+      "sha256": "943287571e798e11317e31353e70a14810a8bbfe63cdc34af8871b8250d78304"
+    },
+    {
+      "path": "exercises/chapter4/solution/solution_4.md",
+      "sha256": "6df69f16c2c44ee1acd664c4b3382076f21026f3e1d81c4d8eabf1173ddfcd83"
+    },
+    {
+      "path": "exercises/chapter4/solution/solution_5.md",
+      "sha256": "82957bcbdefba2e078c6f3c2ff8fb7a99260296b58001fbe7f920a10eafd6a34"
+    },
+    {
+      "path": "exercises/chapter4/solution/solution_6.md",
+      "sha256": "a092d011e051732244b300a0a0215b9ff8e67b687fe736dc335193a4b951f2b4"
+    },
+    {
+      "path": "exercises/chapter5/README.md",
+      "sha256": "324b88f323463a640d9f439272e83724450257f4790fa3baa5a1f5ed7dfa8ccd"
+    },
+    {
+      "path": "exercises/chapter5/resources/solution_1.md",
+      "sha256": "c13a87db64e5da510c7667517aeaf3559a3b456c9d4418f055180494d2368d97"
+    },
+    {
+      "path": "exercises/chapter5/resources/solution_10.md",
+      "sha256": "2d2f166801e2acc8e6afd9d9b167e5349431b5f725ec3d55ce96aa2f9b6b010b"
+    },
+    {
+      "path": "exercises/chapter5/resources/solution_11.md",
+      "sha256": "e12362988774c81c5be63160216af3721cc836f34099c971a75d813c6455bede"
+    },
+    {
+      "path": "exercises/chapter5/resources/solution_12.md",
+      "sha256": "ebbe9e25e1b3508b885cc052cfc7606a1fab3b212fb6df26f54c79898f94787e"
+    },
+    {
+      "path": "exercises/chapter5/resources/solution_2.md",
+      "sha256": "51cfba4b876ffbf16e8cbe221753e6364e5b0839747b2519a2a5e7b62e240bf7"
+    },
+    {
+      "path": "exercises/chapter5/resources/solution_3.md",
+      "sha256": "8302394aa65c670d4e6505992e214b7e5f9e3ddfd3ffbb7ac70e79624fea7f8d"
+    },
+    {
+      "path": "exercises/chapter5/resources/solution_4.md",
+      "sha256": "9f609cb26e4d1a2cf0d05071d9999aa026ecebe772e4703c37b3d03378d2926f"
+    },
+    {
+      "path": "exercises/chapter5/resources/solution_5.md",
+      "sha256": "590045b250dfac5d84523ad0d9009b902aec3386ade3957741950cd4c436c365"
+    },
+    {
+      "path": "exercises/chapter5/resources/solution_6.md",
+      "sha256": "fb468a6e19abae7960fc882d7f6e2cdbe3869e4e0ead3448c53800faa46c36d4"
+    },
+    {
+      "path": "exercises/chapter5/resources/solution_7.md",
+      "sha256": "52f228de9d9c19789dcacc873a6f5cb51656ee44606c7cd4fe0e1ce7376c4158"
+    },
+    {
+      "path": "exercises/chapter5/resources/solution_8.md",
+      "sha256": "9a9f4b15d7911a4c5ae5088f79534b810c38eeb02813107957d9ebc0810bf081"
+    },
+    {
+      "path": "exercises/chapter5/resources/solution_9.md",
+      "sha256": "cc3af05b6407676b3a7bb17b65e3435a2fc0078d1163ae9477258a5510831b86"
+    },
+    {
+      "path": "exercises/chapter5/solution/solution_1.md",
+      "sha256": "670e97c4992610c88172d53c6b5e9288ba702205be7d5c572102d2bcb53600b5"
+    },
+    {
+      "path": "exercises/chapter5/solution/solution_10.md",
+      "sha256": "2607fae7bcfc98532912a933dd67a9efce6c8f15b2cf2c1a9eaea6f846f3ad94"
+    },
+    {
+      "path": "exercises/chapter5/solution/solution_11.md",
+      "sha256": "8907a1fee9326c44f269894b4f0607bb07a5a7ca639a0f4fd5ed457bd2bab46f"
+    },
+    {
+      "path": "exercises/chapter5/solution/solution_12.md",
+      "sha256": "70dbff7d274cd38041daea883fc1a9780c9676297513872cefe9758cfb901ea9"
+    },
+    {
+      "path": "exercises/chapter5/solution/solution_2.md",
+      "sha256": "fe6ad43866fed9945587ed68ed3d00f209e8c80d9891712ff3532814de0f6b24"
+    },
+    {
+      "path": "exercises/chapter5/solution/solution_3.md",
+      "sha256": "f42e1332292b1572d18c26db8e5d92e103d29ad66623c7bd9e86138708e43262"
+    },
+    {
+      "path": "exercises/chapter5/solution/solution_4.md",
+      "sha256": "0aac1209e8f93049a03a8ba114fef8a215c0e089fb07052baa5c70e4908b55aa"
+    },
+    {
+      "path": "exercises/chapter5/solution/solution_5.md",
+      "sha256": "2dd1f52322b93c217f3a45623b8c03c8edd0686df70ade3ed6abbbfac315ab6c"
+    },
+    {
+      "path": "exercises/chapter5/solution/solution_6.md",
+      "sha256": "23c168a518ee435046f6473de8024e4c34ad400e66204908d929b4b845551bc5"
+    },
+    {
+      "path": "exercises/chapter5/solution/solution_7.md",
+      "sha256": "93457ecae5652490826257ccdcbb2b281d250adebf35fd1a0ece254b8afbe898"
+    },
+    {
+      "path": "exercises/chapter5/solution/solution_8.md",
+      "sha256": "78e487847e7b09553a0ebb26dddedb32f3e99f250da884460045089d9d29b790"
+    },
+    {
+      "path": "exercises/chapter5/solution/solution_9.md",
+      "sha256": "49fcf2c194cee850b50d01eac16229cb1b66083803a65f8ca239975ff854dd39"
+    },
+    {
+      "path": "exercises/chapter6/README.md",
+      "sha256": "87909636316b0d9e21c54c4c317b086cab4324ca774889e0b78e9cf7d5c24f9b"
+    },
+    {
+      "path": "exercises/chapter6/resources/solution_1.md",
+      "sha256": "2d885d834d6ccdc794d54d88bd962cce014b8db85fea849326913c2c4dfefbca"
+    },
+    {
+      "path": "exercises/chapter6/resources/solution_10.md",
+      "sha256": "f815dc82298a603c2dae152652352f866875369a95e3e17f2377b9e5ad6b1337"
+    },
+    {
+      "path": "exercises/chapter6/resources/solution_2.md",
+      "sha256": "14289873b67ac3b05acf0e9324b4e16ce1b16a8d205dbb9f92b1a3f20532f020"
+    },
+    {
+      "path": "exercises/chapter6/resources/solution_3.md",
+      "sha256": "8470c6249acbe71c65a7dcb19ab2a22e083ffbc66b2136b461a47034a440f343"
+    },
+    {
+      "path": "exercises/chapter6/resources/solution_4.md",
+      "sha256": "f5ff640ef2e3eba715b2c2d6beb9f947ce28129677ccf0428b4de3b09069a2f1"
+    },
+    {
+      "path": "exercises/chapter6/resources/solution_5.md",
+      "sha256": "c796ce803c444ea616f14a23cf2918135194f428990d294dd833dd7b1d48d43b"
+    },
+    {
+      "path": "exercises/chapter6/resources/solution_6.md",
+      "sha256": "5b6882d75c2ca42d93259977ffdf3e0d8141e221db98fcc211381b56fddece3e"
+    },
+    {
+      "path": "exercises/chapter6/resources/solution_7.md",
+      "sha256": "8e7843d2acb8eaf7be37b253dce4e04f16531cc7c9e46adedb43fc64b380147e"
+    },
+    {
+      "path": "exercises/chapter6/resources/solution_8.md",
+      "sha256": "90d9e91a2ab5c2c7863766b31d88374132e4d2286abe8aa0027916e4ceb1e259"
+    },
+    {
+      "path": "exercises/chapter6/resources/solution_9.md",
+      "sha256": "1b3d512531e6255ae6809f72ab70eb560a9c9c17a7152fff83f876fd38dd7b27"
+    },
+    {
+      "path": "exercises/chapter6/solution/solution_1.md",
+      "sha256": "3197f78af9b018a682101b26e479a267a51b2c245f23bc72e78596ad05bbb51d"
+    },
+    {
+      "path": "exercises/chapter6/solution/solution_10.md",
+      "sha256": "b3753e14fdba5ff0fedefebe9691d01df53ef416dddb2fd0506c3041696d49d4"
+    },
+    {
+      "path": "exercises/chapter6/solution/solution_2.md",
+      "sha256": "18cdb63fdba030f65f538f1cb9305f5e82aa5cb9144adb15baf34fcce0ba8476"
+    },
+    {
+      "path": "exercises/chapter6/solution/solution_3.md",
+      "sha256": "81005b8e14ca3c8bb711eaf0cf36009640a145ee2d18d5153e6d7f077160887a"
+    },
+    {
+      "path": "exercises/chapter6/solution/solution_4.md",
+      "sha256": "67aa8232452bd3ed285f032762a68cf6b6a1717865c730e75bb8d6429572d958"
+    },
+    {
+      "path": "exercises/chapter6/solution/solution_5.md",
+      "sha256": "670c39337f8168cc3071fe20840bd2f6e225dc1af233e2e82922ff509d045cd4"
+    },
+    {
+      "path": "exercises/chapter6/solution/solution_6.md",
+      "sha256": "36c334291eb293b61cf4fbd1a1194a3412d5a8df82f4ac21a9c844402ef58287"
+    },
+    {
+      "path": "exercises/chapter6/solution/solution_7.md",
+      "sha256": "4e5d9121b670d637b83a1f7d9117fd63872e9cf2bb5c6a7f8a6f6181ca516e89"
+    },
+    {
+      "path": "exercises/chapter6/solution/solution_8.md",
+      "sha256": "3b282484167530629b1232a6af569f079028f45d173b40e857bf075843c0e37c"
+    },
+    {
+      "path": "exercises/chapter6/solution/solution_9.md",
+      "sha256": "7af307960ef683fb19014b5c72ae00b0f29244dbe11dde01f56b51e127d3744a"
+    },
+    {
+      "path": "exercises/chapter7/README.md",
+      "sha256": "719cd88f62725cf5ae9b7bf635982fba41d82533429c1c69e44676e1357a995c"
+    },
+    {
+      "path": "exercises/chapter7/resources/solution_1.md",
+      "sha256": "32a7ab62ab1ac2c48a35c86f7abe623cd75efc94846ca246bb56c7a5c2711c7d"
+    },
+    {
+      "path": "exercises/chapter7/resources/solution_10.md",
+      "sha256": "609b8c9174c11eee61178a7cf77e57089f09dc26dd70a8a5065454fa71a724d0"
+    },
+    {
+      "path": "exercises/chapter7/resources/solution_2.md",
+      "sha256": "f99ff81b27f5f3b307dfde6bbaa25d1f4c718e6def6cfcd266d24aaf35d90d84"
+    },
+    {
+      "path": "exercises/chapter7/resources/solution_3.md",
+      "sha256": "2cbadeb444703ce74b5108a9eb1be5afd8d537b8deba2e66ff9b28f57fb233f0"
+    },
+    {
+      "path": "exercises/chapter7/resources/solution_4.md",
+      "sha256": "578dcc934e18eba9e3cff8b1d8213c520a2acf7d5dae37d45ae1c8291eea2b78"
+    },
+    {
+      "path": "exercises/chapter7/resources/solution_5.md",
+      "sha256": "983f5ffabf8f12a07887056b4ec74a0c7102d3cff9bd789cc14028fbc131a528"
+    },
+    {
+      "path": "exercises/chapter7/resources/solution_6.md",
+      "sha256": "ed101094d2bc6d4f4bd0eb37ef14fdfa72b1dcfb9af229e5c414c072a8d7d38c"
+    },
+    {
+      "path": "exercises/chapter7/resources/solution_7.md",
+      "sha256": "203fdae0b3b1429ed2490c054b018ebd73a9e102056d2ae8602a69a555a01934"
+    },
+    {
+      "path": "exercises/chapter7/resources/solution_8.md",
+      "sha256": "97a29736172a0659f42cd7a7c80e8bea1284236badb37ace6f3d7cb7f9926c1a"
+    },
+    {
+      "path": "exercises/chapter7/resources/solution_9.md",
+      "sha256": "e0b069c93902cd6a5ccc37716989814a2c234c0c03852befcd1a182faf63e1ec"
+    },
+    {
+      "path": "exercises/chapter7/solution/solution_1.md",
+      "sha256": "35d02e267896655015fb37bdd7ca41adedb942817c0840d092e8995bd06bf9bd"
+    },
+    {
+      "path": "exercises/chapter7/solution/solution_10.md",
+      "sha256": "9b32c26b139b13c42d772b39e6621d946452502da18d075ee745f0f9e79ff85b"
+    },
+    {
+      "path": "exercises/chapter7/solution/solution_2.md",
+      "sha256": "e1f0f44862c634b5fb5a970ee1d283324b8efd25e028821dee651836bb7291d0"
+    },
+    {
+      "path": "exercises/chapter7/solution/solution_3.md",
+      "sha256": "fa89932e3bc87a0de945a6408a10754eca4daec9d1ece68d732256653173cefe"
+    },
+    {
+      "path": "exercises/chapter7/solution/solution_4.md",
+      "sha256": "fe0498adaa6867e003c74c0f1499509feaf85a2e4f8a0de717ac3ba9c0b373c9"
+    },
+    {
+      "path": "exercises/chapter7/solution/solution_5.md",
+      "sha256": "75b4a2086bd235544a2872e1e1521193435d4d182dcdc56752c2a52aed919c02"
+    },
+    {
+      "path": "exercises/chapter7/solution/solution_6.md",
+      "sha256": "e5626a1260abadbc61ac508d49d75e0898884e431d3f0d21be548d1ec3de9d1d"
+    },
+    {
+      "path": "exercises/chapter7/solution/solution_7.md",
+      "sha256": "d78d5d82783a7d7ae63c1abbc9e4be40613985c0206f1c2a72bf92058ccef1a9"
+    },
+    {
+      "path": "exercises/chapter7/solution/solution_8.md",
+      "sha256": "ac8a942e544528f0faef7996f85c9f6da602365d1f9d69e49ff333f9987402bc"
+    },
+    {
+      "path": "exercises/chapter7/solution/solution_9.md",
+      "sha256": "8a8ff45bd3db820bf2e24265f0e637a6e8052fa80c754bdf52919b59ff184275"
+    },
+    {
+      "path": "exercises/chapter8/README.md",
+      "sha256": "f0bb71a1b0abb72863fed586996c7bd7046cfd4c1f8c65434d84bf5cc9870fdf"
+    },
+    {
+      "path": "exercises/chapter8/resources/solution_1.md",
+      "sha256": "7fedfeee753de5436290bd41d74de18ecdfd0ab76219fda39a50199dcf42be2a"
+    },
+    {
+      "path": "exercises/chapter8/resources/solution_2.md",
+      "sha256": "3430f55e5eea14207137f99074af5f33d553975f9a99c484d849183c1fdbab30"
+    },
+    {
+      "path": "exercises/chapter8/resources/solution_3.md",
+      "sha256": "83b2a9cb415021415d56391e300789873152d48724d3650baaa293ec59f43108"
+    },
+    {
+      "path": "exercises/chapter8/resources/solution_4.md",
+      "sha256": "c4bd3ebed6941ba65eceb6a53492410f1e0ab8f7c742183ad90579ea637aa1c0"
+    },
+    {
+      "path": "exercises/chapter8/resources/solution_5.md",
+      "sha256": "0f5423fa89185353e4c5584badf64bb2bccffd91f3eab0464254ba90ac7f29e2"
+    },
+    {
+      "path": "exercises/chapter8/resources/solution_6.md",
+      "sha256": "801bb20c28ba8711163aaeea2d1fa2c4282363d0cb766b672ab144340e1e9ffc"
+    },
+    {
+      "path": "exercises/chapter8/solution/solution_1.md",
+      "sha256": "33747b431a9bdea726da7615e56505904ca26658d5a65993ae19242df5104258"
+    },
+    {
+      "path": "exercises/chapter8/solution/solution_2.md",
+      "sha256": "500160b0acde99eed475147b01ed8846bc9e008945cf3905af0c61fb6fd9b874"
+    },
+    {
+      "path": "exercises/chapter8/solution/solution_3.md",
+      "sha256": "7b8491493f58efa802efceebfb5b3a7d7960452f764898472409cb33c939d226"
+    },
+    {
+      "path": "exercises/chapter8/solution/solution_4.md",
+      "sha256": "17aa78fd3fe42e2a5ca95f6a4f21d3bf402db942d7b00b11ba955f06d7922e70"
+    },
+    {
+      "path": "exercises/chapter8/solution/solution_5.md",
+      "sha256": "b688c5a87bf473fb13d983491b676be3a0d83f113d51618687dba4248de6584e"
+    },
+    {
+      "path": "exercises/chapter8/solution/solution_6.md",
+      "sha256": "d8d54124601194214e328b3694518d0b5df68307e8daaca0a17ca3a1429bfc5d"
+    },
+    {
+      "path": "exercises/chapter9/README.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/add_watermark.py",
+      "sha256": "9d122e930d8be90d20cb3e9758c836053c5e58db80523c7030c6fc8224305ba4"
+    },
+    {
+      "path": "scripts/check_watermark.py",
+      "sha256": "9d22473440d8369ec889be9a420ae8669e55f32d11890aaf3801534cc152d2dc"
+    },
+    {
+      "path": "scripts/rename_images.py",
+      "sha256": "e40ac0824b1bad92ba57949028e49267c5f1f49c4eae7be24d792737be958395"
+    }
+  ]
+}
